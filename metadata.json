@@ -1,0 +1,5 @@
+{
+  "name": "Delhi NCR AQI Navigator",
+  "description": "A modern, dark-mode Air Quality Index dashboard for Delhi NCR featuring real-time pollutant tracking, health advisories, and forecasting.",
+  "requestFramePermissions": []
+}
